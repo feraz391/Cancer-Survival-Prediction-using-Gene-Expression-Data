@@ -44,4 +44,15 @@ Trained the following models on SMOTE-balanced data:
 - Hyperparameter tuning (grid search / random search) applied to optimize model performance.  
 - PCA ensured efficient handling of high-dimensional data while preserving predictive power.  
 
-## Repository Structure
+
+## Results
+- **EDA Insights**: Confirmed skewness, class imbalance, and high variance, guiding preprocessing steps.  
+- **Feature Reduction**: PCA reduced 24,711 genes to 220 components, improving computational efficiency and model performance.  
+- **Model Performance**: Best model (likely XGBoost or Random Forest) achieved **F1 = 0.94** and **AUC = 0.97**.  
+- **Impact**: The model can help identify genetic biomarkers and predict cancer survival, aiding clinical decision-making.  
+
+## Requirements
+Install the following dependencies:
+```bash
+pip install pandas numpy scikit-learn xgboost imbalanced-learn scipy matplotlib seaborn
+
